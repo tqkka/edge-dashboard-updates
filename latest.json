@@ -1,4 +1,4 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.12",
   "installer": "https://api.github.com/repos/tqkka/edge-dashboard-updates/contents/edge-dashboard-setup.exe"
 }
